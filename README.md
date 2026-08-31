@@ -8,7 +8,7 @@ Business grad (BBA) turned builder — learning to code and using it to power cr
 ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
 ![Blender](https://img.shields.io/badge/-Blender-E87D0D?style=flat&logo=blender&logoColor=white)
-
+![DaVinci Resolve](https://img.shields.io/badge/-DaVinci%20Resolve-233A51?style=flat&logo=davinciresolve&logoColor=white)
 ## 🎯 Currently
 
 - 📚 Learning Python, MongoDB, and MySQL
